@@ -1,0 +1,77 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "09 Segment Train Batch",
+      "type": "python",
+      "request": "launch",
+      "program": "${workspaceFolder}/scripts/09_segment_tree.py",
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}",
+      "python": "${workspaceFolder}/.venv/Scripts/python.exe",
+      "args": [
+        "--dataset_root",
+        "${workspaceFolder}/dataset",
+        "--split",
+        "train",
+        "--all_images",
+        "--skip_existing",
+        "--save_cutout"
+      ]
+    },
+    {
+      "name": "09 Segment Val Batch",
+      "type": "python",
+      "request": "launch",
+      "program": "${workspaceFolder}/scripts/09_segment_tree.py",
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}",
+      "python": "${workspaceFolder}/.venv/Scripts/python.exe",
+      "args": [
+        "--dataset_root",
+        "${workspaceFolder}/dataset",
+        "--split",
+        "val",
+        "--all_images",
+        "--skip_existing",
+        "--save_cutout"
+      ]
+    },
+    {
+      "name": "09 Segment Test Batch",
+      "type": "python",
+      "request": "launch",
+      "program": "${workspaceFolder}/scripts/09_segment_tree.py",
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}",
+      "python": "${workspaceFolder}/.venv/Scripts/python.exe",
+      "args": [
+        "--dataset_root",
+        "${workspaceFolder}/dataset",
+        "--split",
+        "test",
+        "--all_images",
+        "--skip_existing",
+        "--save_cutout"
+      ]
+    },
+    {
+      "name": "09 Segment Single Celtis",
+      "type": "python",
+      "request": "launch",
+      "program": "${workspaceFolder}/scripts/09_segment_tree.py",
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}",
+      "python": "${workspaceFolder}/.venv/Scripts/python.exe",
+      "args": [
+        "--image",
+        "${workspaceFolder}/dataset/test/img/Celtis sinensis_tree_1 (208).JPG",
+        "--dataset_root",
+        "${workspaceFolder}/dataset",
+        "--split",
+        "test",
+        "--save_cutout"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "dataset": "Arbocensus",
+  "views_per_tree": [2, 3],
+  "ground_truth_source": "video_or_dense_capture",
+  "models": [
+    {
+      "name": "COLMAP",
+      "type": "photogrammetry_baseline",
+      "repo": "https://github.com/colmap/colmap"
+    },
+    {
+      "name": "Few-Shot NeRF",
+      "type": "sparse_view_nerf",
+      "candidate_repo": "https://github.com/Wanggcong/SparseNeRF"
+    },
+    {
+      "name": "Instant-NGP",
+      "type": "accelerated_nerf",
+      "repo": "https://github.com/NVlabs/instant-ngp"
+    },
+    {
+      "name": "3D Gaussian Splatting",
+      "type": "gaussian_rendering",
+      "repo": "https://github.com/graphdeco-inria/gaussian-splatting"
+    }
+  ],
+  "digital_metrics": [
+    "chamfer_distance",
+    "hausdorff_distance",
+    "earth_movers_distance",
+    "f_score",
+    "normal_consistency",
+    "completeness"
+  ],
+  "physical_metrics": [
+    "direct_printability",
+    "watertight",
+    "manifold",
+    "component_count",
+    "hole_count",
+    "required_decimation_percent",
+    "geometry_retention_after_decimation"
+  ]
+}

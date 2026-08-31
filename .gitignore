@@ -1,0 +1,40 @@
+﻿# Environments
+.venv/
+.venv
+__pycache__/
+
+# Latex
+*.tex
+*.pdf
+*.aux
+*.log
+*.toc
+*.out
+*.lof
+*.lot
+*.bbl
+*.blg
+*.bst
+*.bib
+*.sty
+EjemploFormatoMemoriaLatex/
+
+# Heavy data
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.pt
+*.pth
+*.zip
+*.rar
+*.7z
+data/
+models/
+resultados_finales/
+csv/
+drive-download*/
+*.npy
+*.ply
+*.obj
+*.bin
