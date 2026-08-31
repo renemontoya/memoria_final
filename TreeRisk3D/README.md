@@ -1,52 +1,32 @@
-# TreeRisk3D - Arbocensus Multivista
+﻿# TreeRisk3D - Reconstrucción 3D de Arbolado Urbano
 
-Esta copia del proyecto ya no usa el flujo anterior.
+Este repositorio contiene el código funcional y la interfaz de usuario (GUI) para el proceso de reconstrucción tridimensional automatizada de árboles urbanos, utilizando captura con dispositivos móviles.
 
-Ahora queda enfocada solo en:
+## Interfaz Gráfica (GUI)
 
-- dataset **Arbocensus**
-- reconstruccion 3D con `2` o `3` imagenes por arbol
-- ground truth construido desde video o captura densa
-- comparacion entre cuatro tecnologias:
-  - `COLMAP`
-  - `Few-Shot NeRF`
-  - `Instant-NGP`
-  - `3D Gaussian Splatting`
-- evaluacion geometrica y de impresion 3D
+El sistema cuenta con una interfaz gráfica interactiva que orquesta todo el flujo de trabajo:
+1. Selección y carga de videos o imágenes del árbol.
+2. Segmentación automática de los especímenes (aislamiento del fondo usando IA).
+3. Reconstrucción tridimensional mediante diversos motores.
+4. Generación y visualización de la malla volumétrica final.
 
-## Estructura actual
+### Cómo ejecutar la interfaz
 
-```text
-TreeRisk3D/
-  configs/
-  data/
-  docs/
-  metrics/
-  outputs/
-  scripts/
-```
+Para iniciar la herramienta funcional, simplemente haz doble clic en el archivo proporcionado en la raíz del proyecto:
 
-## Documentos base
+- **Iniciar_TreeRisk3D.bat**
 
-- plan de investigacion:
-  [docs/ARB0CENSUS_RESEARCH_PLAN.md](C:\Users\Arboc\Documents\TreeRisk3D\docs\ARB0CENSUS_RESEARCH_PLAN.md)
-- protocolo de evaluacion:
-  [configs/evaluation_protocol.json](C:\Users\Arboc\Documents\TreeRisk3D\configs\evaluation_protocol.json)
+O alternativamente, desde tu terminal con el entorno virtual activado:
+`ash
+python scripts/13_gui_app.py
+`
 
-## Metricas principales
+## Datos y Modelos
 
-- Chamfer Distance
-- Hausdorff Distance
-- Earth Mover's Distance
-- F-Score
-- Consistencia de normales
-- Imprimibilidad directa
-- Watertight / manifold
-- Porcentaje de decimacion requerido
+Debido al tamaño de los archivos, los modelos pre-entrenados, videos de muestra y resultados generados no se encuentran en este repositorio. 
 
-## Repos de referencia
+Puedes descargar todos los datos funcionales y resultados del proyecto desde el siguiente enlace:
 
-- COLMAP: https://github.com/colmap/colmap
-- Instant-NGP: https://github.com/NVlabs/instant-ngp
-- 3D Gaussian Splatting: https://github.com/graphdeco-inria/gaussian-splatting
-- SparseNeRF: https://github.com/Wanggcong/SparseNeRF
+🔗 **[Descargar Datos y Modelos (Google Drive)](https://drive.google.com/drive/folders/1aoPibS2PifYhnF1itPC_IzfBsSvRccby?usp=sharing)**
+
+*(Descomprime o pega las carpetas descargadas directamente en la raíz de este proyecto para que la interfaz pueda utilizarlos).*
